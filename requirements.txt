@@ -9,6 +9,8 @@ tenacity
 jinja2
 structlog
 qdrant-client
+aiofiles
+python-multipart
 
 # Блок 6.3 — LangGraph
 langgraph>=1.0,<2
